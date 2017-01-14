@@ -7,32 +7,20 @@ The first difference is when we use the numpy.mean it is calculated immediately 
 The second difference is when we use integer array with numpy.mean, it returns a float value. But with tf.reduce_mean, it returns int value.
 
 npMean = np.mean(c)  
-
 print(npMean+1)  
 
-
 tfMean = tf.reduce_mean(c)  
-
 Add = tfMean + 1  
-
 with tf.Session() as sess:  
-
     result = sess.run(Add)  
-
     print(result)  
 
 for c=[10,11]  
-
 result:  
-
 11.5  
-
 11  
 
 for c=[10,11.5]  
-
 result:  
-
 11.5  
-
 11.5
